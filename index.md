@@ -1,0 +1,46 @@
+# Privacy Policy — opencorner
+
+_Last updated: 2026-12-08_
+
+opencorner is a free directory that helps people in Lebanon discover small and homemade businesses.
+This policy explains what we collect and why. Contact: **info.opencorner@gmail.com**.
+
+## If you browse
+- You do **not** need an account to browse or search.
+- We do not use advertising or tracking SDKs.
+- Our servers keep short-lived technical logs (time, page requested, error codes) to keep the service running.
+  If you report a business, we store the reason and any details you give, with a one-way hash of your IP address
+  (not the address itself) to limit abuse. These are kept with the report.
+- Your language choice is stored only on your phone.
+
+## If you list a business
+- **Phone number**: you sign in with your phone number through Google Firebase Authentication, which sends the
+  verification SMS. We store your number to identify your account and to mark a business as "phone verified" when
+  its WhatsApp or phone link matches it. We never show your sign-in number unless you add it as a business link yourself.
+- **Google sign-in (optional)**: we receive your Google account id and email address.
+- **Display name** you enter, and everything you publish for your business (name, descriptions, photos, prices,
+  links, area). Published business pages are **public** by design.
+- **Photos** you upload are stored on Cloudflare R2 and served publicly once your business is approved.
+
+## Who processes the data
+Google Firebase (sign-in), Google Cloud Run (servers), Neon (database), Cloudflare (image storage).
+We do not sell or share your data with anyone else.
+
+## Deleting your data
+In the app: **Settings → Delete my account**. This permanently deletes your account, all your businesses, items and
+photos from our database and storage straight away (backups are kept for up to 14 days, then removed).
+You can also email **info.opencorner@gmail.com** and we will delete it for you within 30 days.
+
+## Children
+The app is not directed at children under 13 and business owners must be at least 18.
+
+## Changes
+We will update this page and the date above when this policy changes.
+
+---
+
+# Terms of use (short)
+- Businesses are responsible for what they list, their prices and their products. opencorner does not sell anything,
+  take payments, or take part in any deal between customers and businesses.
+- Don't list illegal, dangerous or misleading things, or content you don't own. We may hide or remove any listing.
+- The service is provided as is, free of charge.
