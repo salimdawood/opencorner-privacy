@@ -29,6 +29,8 @@ We do not sell or share your data with anyone else.
 ## Deleting your data
 In the app: **Settings → Delete my account**. This permanently deletes your account, all your businesses, items and
 photos from our database and storage straight away (backups are kept for up to 14 days, then removed).
+When you delete a business, section or item inside the app, we keep it hidden for 30 days so you can undo it, then
+erase it and its photos.
 You can also email **info.opencorner@gmail.com** and we will delete it for you within 30 days.
 
 ## Children
