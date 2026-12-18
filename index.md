@@ -1,6 +1,6 @@
 # Privacy Policy — opencorner
 
-_Last updated: 2026-12-08_
+_Last updated: 2026-12-18_
 
 opencorner is a free directory that helps people in Lebanon discover small and homemade businesses.
 This policy explains what we collect and why. Contact: **info.opencorner@gmail.com**.
@@ -11,19 +11,27 @@ This policy explains what we collect and why. Contact: **info.opencorner@gmail.c
 - Our servers keep short-lived technical logs (time, page requested, error codes) to keep the service running.
   If you report a business, we store the reason and any details you give, with a one-way hash of your IP address
   (not the address itself) to limit abuse. These are kept with the report.
-- Your language choice is stored only on your phone.
+- Your language choice, the area you pick on the home screen, and the list of businesses you recently opened are stored
+  only on your phone. We never receive them.
+- **Device check**: to keep the service safe from abuse, the app asks Google (Play Integrity and Firebase App Check) to
+  confirm that the request comes from the genuine app on a real device. Google receives device and app integrity
+  signals for this; we receive only the pass or fail result.
 
 ## If you list a business
 - **Phone number**: you sign in with your phone number through Google Firebase Authentication, which sends the
   verification SMS. We store your number to identify your account and to mark a business as "phone verified" when
   its WhatsApp or phone link matches it. We never show your sign-in number unless you add it as a business link yourself.
 - **Google sign-in (optional)**: we receive your Google account id and email address.
+- **Notifications (optional)**: if you allow notifications, we store a device token (an id Google Firebase Cloud
+  Messaging gives your phone) with your account, so we can tell you when a business is approved or needs changes.
+  Admins get a message when a business waits for review. You can turn them off in the app (Settings) or in your
+  phone's settings, and the token is removed when you sign out or delete your account.
 - **Display name** you enter, and everything you publish for your business (name, descriptions, photos, prices,
   links, area). Published business pages are **public** by design.
 - **Photos** you upload are stored on Cloudflare R2 and served publicly once your business is approved.
 
 ## Who processes the data
-Google Firebase (sign-in), Google Cloud Run (servers), Neon (database), Cloudflare (image storage).
+Google Firebase (sign-in, device checks, notifications), Google Cloud Run (servers), Neon (database), Cloudflare (image storage).
 We do not sell or share your data with anyone else.
 
 ## Deleting your data
@@ -45,4 +53,5 @@ We will update this page and the date above when this policy changes.
 - Businesses are responsible for what they list, their prices and their products. opencorner does not sell anything,
   take payments, or take part in any deal between customers and businesses.
 - Don't list illegal, dangerous or misleading things, or content you don't own. We may hide or remove any listing.
+- What you can and cannot publish, and what happens when a rule is broken, is in the [Content rules](https://salimdawood.github.io/opencorner-privacy/content-rules.html). By listing a business you agree to them.
 - The service is provided as is, free of charge.
