@@ -29,6 +29,12 @@ This policy explains what we collect and why. Contact: **info.opencorner@gmail.c
 - **Display name** you enter, and everything you publish for your business (name, descriptions, photos, prices,
   links, area). Published business pages are **public** by design.
 - **Photos** you upload are stored on Cloudflare R2 and served publicly once your business is approved.
+- **Content rules agreement**: when you submit a business for review we record which version of the
+  [content rules](https://salimdawood.github.io/opencorner-privacy/content-rules.html) you agreed to, and when.
+- **Accounts removed for serious breaches**: if we remove an account for a serious breach of the content rules, we keep a
+  keyed one-way hash of its phone number and of its email address (not the number or address itself), with the reason and
+  the name of the business, so the same number or email cannot list again. We keep it until we unblock it, for example
+  after an appeal or when a number is given to someone else. We do not use it for anything else.
 
 ## Who processes the data
 Google Firebase (sign-in, device checks, notifications), Google Cloud Run (servers), Neon (database), Cloudflare (image storage).
@@ -37,6 +43,7 @@ We do not sell or share your data with anyone else.
 ## Deleting your data
 In the app: **Settings → Delete my account**. This permanently deletes your account, all your businesses, items and
 photos from our database and storage straight away (backups are kept for up to 14 days, then removed).
+The only thing we may keep is the keyed hash of a number or email blocked for a serious breach (see above).
 When you delete a business, section or item inside the app, we keep it hidden for 30 days so you can undo it, then
 erase it and its photos.
 You can also email **info.opencorner@gmail.com** and we will delete it for you within 30 days.
