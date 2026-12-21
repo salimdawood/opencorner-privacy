@@ -1,6 +1,6 @@
 # Privacy Policy — opencorner
 
-_Last updated: 2026-12-18_
+_Last updated: 2026-12-21_
 
 opencorner is a free directory that helps people in Lebanon discover small and homemade businesses.
 This policy explains what we collect and why. Contact: **info.opencorner@gmail.com**.
@@ -16,6 +16,11 @@ This policy explains what we collect and why. Contact: **info.opencorner@gmail.c
 - **Device check**: to keep the service safe from abuse, the app asks Google (Play Integrity and Firebase App Check) to
   confirm that the request comes from the genuine app on a real device. Google receives device and app integrity
   signals for this; we receive only the pass or fail result.
+- **Anonymous usage counts**: our server adds up, per day, how often business pages and items are opened, which categories and
+  areas are searched, how often contact buttons (WhatsApp, Instagram, phone and others) are tapped, which app versions are in
+  use, and the words people search for. No account, IP address or device id is stored with these counts. A search word is shown
+  to us only when at least three searches used it, rarely used words are deleted after a month, and text that looks like a
+  number, phone number or email address is never kept. The counts are deleted after 13 months.
 
 ## If you list a business
 - **Phone number**: you sign in with your phone number through Google Firebase Authentication, which sends the
