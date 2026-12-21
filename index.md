@@ -1,8 +1,8 @@
-# Privacy Policy — opencorner
+# Privacy Policy — OpenCorner
 
 _Last updated: 2026-12-21_
 
-opencorner is a free directory that helps people in Lebanon discover small and homemade businesses.
+OpenCorner is a free directory that helps people in Lebanon discover small and homemade businesses.
 This policy explains what we collect and why. Contact: **info.opencorner@gmail.com**.
 
 ## If you browse
@@ -48,10 +48,14 @@ We do not sell or share your data with anyone else.
 ## Deleting your data
 In the app: **Settings → Delete my account**. This permanently deletes your account, all your businesses, items and
 photos from our database and storage straight away (backups are kept for up to 14 days, then removed).
-The only thing we may keep is the keyed hash of a number or email blocked for a serious breach (see above).
+The only personal data we may keep is the keyed hash of a number or email blocked for a serious breach (see above).
 When you delete a business, section or item inside the app, we keep it hidden for 30 days so you can undo it, then
 erase it and its photos.
-You can also email **info.opencorner@gmail.com** and we will delete it for you within 30 days.
+To delete only part of your data without deleting your account (for example one business, or your notification token), delete
+it in the app, or email **info.opencorner@gmail.com** and tell us what to remove. You can also email us to delete everything.
+We reply and delete within 30 days.
+The anonymous usage counts (see above) are not tied to an account, so they are not deleted with it; they are removed after
+13 months.
 
 ## Children
 The app is not directed at children under 13 and business owners must be at least 18.
@@ -62,7 +66,7 @@ We will update this page and the date above when this policy changes.
 ---
 
 # Terms of use (short)
-- Businesses are responsible for what they list, their prices and their products. opencorner does not sell anything,
+- Businesses are responsible for what they list, their prices and their products. OpenCorner does not sell anything,
   take payments, or take part in any deal between customers and businesses.
 - Don't list illegal, dangerous or misleading things, or content you don't own. We may hide or remove any listing.
 - What you can and cannot publish, and what happens when a rule is broken, is in the [Content rules](https://salimdawood.github.io/opencorner-privacy/content-rules.html). By listing a business you agree to them.
