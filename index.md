@@ -3,7 +3,7 @@
 _Last updated: 2026-12-27_
 
 OpenCorner is a free directory that helps people in Lebanon discover small and homemade businesses.
-This policy explains what we collect and why. Contact: **info.opencorner@gmail.com**.
+This policy explains what we collect and why. Contact: **support@opencornerapp.com**.
 
 ## If you browse
 - You do **not** need an account to browse or search.
@@ -67,7 +67,7 @@ The only personal data we may keep is the keyed hash of a number or email blocke
 When you delete a business, section or item inside the app, we keep it hidden for 30 days so you can undo it, then
 erase it and its photos. A draft or a business that needs changes that you leave unedited for 90 days is treated the same way (see above).
 To delete only part of your data without deleting your account (for example one business, or your notification token), delete
-it in the app, or email **info.opencorner@gmail.com** and tell us what to remove. You can also email us to delete everything.
+it in the app, or email **support@opencornerapp.com** and tell us what to remove. You can also email us to delete everything.
 We reply and delete within 30 days.
 The anonymous usage counts (see above) are not tied to an account, so they are not deleted with it; they are removed after
 13 months.

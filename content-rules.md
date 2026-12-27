@@ -4,7 +4,7 @@ _Last updated: 2026-12-18_
 
 opencorner is a free directory that helps people in Lebanon discover small and homemade businesses.
 These rules say what you can and cannot publish. By listing a business you agree to them.
-Questions or appeals: **info.opencorner@gmail.com**.
+Questions or appeals: **support@opencornerapp.com**.
 
 ## What you can publish
 - A real business, or a real homemade or small-scale activity, that you own or run.
@@ -32,7 +32,7 @@ Questions or appeals: **info.opencorner@gmail.com**.
 - We cannot refund or restore anything lost this way, and the service is free of charge.
 
 ## If you think we made a mistake
-Email **info.opencorner@gmail.com** with the name of your business and what happened. We will look at it again and
+Email **support@opencornerapp.com** with the name of your business and what happened. We will look at it again and
 answer you. We may ask for proof that you own the business or the photos.
 
 ## Changes
@@ -48,7 +48,7 @@ _آخر تحديث: 2026-12-18_
 
 opencorner دليل مجاني يساعد الناس في لبنان على اكتشاف المشاريع الصغيرة والمنزلية.
 تبيّن هذه القواعد ما يجوز نشره وما لا يجوز. بإضافتك مشروعاً فإنك توافق عليها.
-للأسئلة أو الاعتراض: **info.opencorner@gmail.com**.
+للأسئلة أو الاعتراض: **support@opencornerapp.com**.
 
 ## ما يمكنك نشره
 - مشروع حقيقي، أو نشاط منزلي أو صغير حقيقي، تملكه أو تديره.
@@ -75,7 +75,7 @@ opencorner دليل مجاني يساعد الناس في لبنان على اك
 - لا يمكننا تعويض أو استرجاع ما يُفقد بهذه الطريقة، والخدمة مجانية.
 
 ## إذا رأيت أننا أخطأنا
-راسلنا على **info.opencorner@gmail.com** مع اسم مشروعك وما حدث. سنعيد النظر ونردّ عليك.
+راسلنا على **support@opencornerapp.com** مع اسم مشروعك وما حدث. سنعيد النظر ونردّ عليك.
 وقد نطلب إثباتاً بأنك تملك المشروع أو الصور.
 
 ## التغييرات
