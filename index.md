@@ -50,7 +50,7 @@ This policy explains what we collect and why. Contact: **info.opencorner@gmail.c
   links, area). Published business pages are **public** by design.
 - **Photos** you upload are stored on Cloudflare R2 and served publicly once your business is approved.
 - **Content rules agreement**: when you submit a business for review we record which version of the
-  [content rules](https://salimdawood.github.io/opencorner-privacy/content-rules.html) you agreed to, and when.
+  [content rules](https://privacy.opencornerapp.com/content-rules.html) you agreed to, and when.
 - **Accounts removed for serious breaches**: if we remove an account for a serious breach of the content rules, we keep a
   keyed one-way hash of its phone number and of its email address (not the number or address itself), with the reason and
   the name of the business, so the same number or email cannot list again. We keep it until we unblock it, for example
@@ -84,5 +84,5 @@ We will update this page and the date above when this policy changes.
 - Businesses are responsible for what they list, their prices and their products. OpenCorner does not sell anything,
   take payments, or take part in any deal between customers and businesses.
 - Don't list illegal, dangerous or misleading things, or content you don't own. We may hide or remove any listing.
-- What you can and cannot publish, and what happens when a rule is broken, is in the [Content rules](https://salimdawood.github.io/opencorner-privacy/content-rules.html). By listing a business you agree to them.
+- What you can and cannot publish, and what happens when a rule is broken, is in the [Content rules](https://privacy.opencornerapp.com/content-rules.html). By listing a business you agree to them.
 - The service is provided as is, free of charge.
