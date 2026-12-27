@@ -1,6 +1,6 @@
 # Privacy Policy — OpenCorner
 
-_Last updated: 2026-12-25_
+_Last updated: 2026-12-27_
 
 OpenCorner is a free directory that helps people in Lebanon discover small and homemade businesses.
 This policy explains what we collect and why. Contact: **info.opencorner@gmail.com**.
@@ -12,7 +12,9 @@ This policy explains what we collect and why. Contact: **info.opencorner@gmail.c
   If you report a business, we store the reason and any details you give, with a one-way hash of your IP address
   (not the address itself) to limit abuse. These are kept with the report.
 - Your language choice, the area you pick on the home screen, the list of businesses you recently opened and your recent
-  searches are stored only on your phone. We never receive them. Photos waiting to upload are also kept on your phone until they are sent,
+  searches are stored only on your phone. We never receive them. The categories you tick in "Select preferences" are
+  also kept on your phone; the app sends their numbers to our server only to fetch suggestions, and we do not link them
+  to you or keep them as your profile. Photos waiting to upload are also kept on your phone until they are sent,
   for up to 7 days, and then deleted.
 - **Device check**: to keep the service safe from abuse, the app asks Google (Play Integrity and Firebase App Check) to
   confirm that the request comes from the genuine app on a real device. Google receives device and app integrity
