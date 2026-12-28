@@ -1,6 +1,6 @@
 # Privacy Policy — OpenCorner
 
-_Last updated: 2026-12-27_
+_Last updated: 2026-12-28_
 
 OpenCorner is a free directory that helps people in Lebanon discover small and homemade businesses.
 This policy explains what we collect and why. Contact: **support@opencornerapp.com**.
@@ -37,7 +37,7 @@ This policy explains what we collect and why. Contact: **support@opencornerapp.c
 - **Google sign-in (optional)**: we receive your Google account id and email address.
 - **Notifications (optional)**: if you allow notifications, we store a device token (an id Google Firebase Cloud
   Messaging gives your phone) with your account, so we can tell you when a business is approved or needs changes.
-  Admins get a message when a business waits for review. You can turn them off in the app (Settings) or in your
+  Admins get a message when a business waits for review or is reported. You can turn them off in the app (Settings) or in your
   phone's settings, and the token is removed when you sign out or delete your account.
 - **Notifications list (inbox)**: each notice we send you (a business approved, needing changes, hidden or visible again, a
   reminder before a deleted business is erased, a weekly summary of your page views and contact taps, a message from the
